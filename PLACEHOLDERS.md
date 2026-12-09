@@ -15,4 +15,4 @@ Items still to be filled in before launch. Each is marked `TBD` (or an obvious p
 
 Miner examples also use `YOUR_QRRN_ADDRESS`, which stands for the miner's own address and is not a TBD item.
 
-GitHub Pages: Settings -> Pages -> Source: deploy from branch `main`, folder `/docs`.
+Website: https://quorrin.github.io/ is served from the separate repository quorrin/quorrin.github.io (GitHub Pages from `main`, root). The files in `docs/` of this repository (`index.html`, `docs/assets/`) are the source copy of the site.

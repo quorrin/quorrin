@@ -4,7 +4,7 @@ Quorrin Core is the official full-node wallet for **Windows 64-bit**. The Linux,
 
 ## 1. Download and verify
 
-1. Open the [Releases page](https://github.com/perlmine1/quorrin/releases/latest) and download the Windows archive (file name: TBD; the release is published once the wallet build is ready).
+1. Open the [Releases page](https://github.com/quorrin/quorrin/releases/latest) and download the Windows archive (file name: TBD; the release is published once the wallet build is ready).
 2. Check the checksum. In PowerShell:
    ```
    Get-FileHash <downloaded file> -Algorithm SHA256

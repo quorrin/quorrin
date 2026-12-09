@@ -5,7 +5,7 @@
 
 > **Status: pre-launch.** Genesis time is **TBD** (will be announced at least 7 days in advance). The Windows wallet will be published on the Releases page soon; Linux, macOS and Android wallets are **in development**. There are no pools, no explorer and no exchange listings yet. QRRN has no market value at launch and nothing here is a promise of profit.
 
-Website: https://perlmine1.github.io/quorrin/
+Website: https://quorrin.github.io/
 
 ## Overview
 
@@ -37,7 +37,7 @@ python3 tools/emission.py
 
 | Platform | Status | Link |
 |---|---|---|
-| Windows 64-bit (Quorrin Core) | Coming soon | [Releases](https://github.com/perlmine1/quorrin/releases/latest) |
+| Windows 64-bit (Quorrin Core) | Coming soon | [Releases](https://github.com/quorrin/quorrin/releases/latest) |
 | Linux | In development | - |
 | macOS | In development | - |
 | Android | In development | - |
@@ -70,7 +70,7 @@ More in [docs/mining-guide.md](docs/mining-guide.md).
 
 The Windows wallet is built from the Quorrin source tree (a Ravencoin-Core-style Bitcoin-derived code base). The source release is published together with the wallet. Outline:
 
-1. Clone: `git clone https://github.com/perlmine1/quorrin.git` and check out the release tag (the wallet source is added to the repository / release tag when the wallet is published).
+1. Clone: `git clone https://github.com/quorrin/quorrin.git` and check out the release tag (the wallet source is added to the repository / release tag when the wallet is published).
 2. Linux/WSL cross-build for Windows (Depends system): `cd depends && make HOST=x86_64-w64-mingw32 && cd .. && ./autogen.sh && CONFIG_SITE=$PWD/depends/x86_64-w64-mingw32/share/config.site ./configure --prefix=/ && make -j$(nproc)`.
 3. Outputs: `quorrind.exe`, `quorrin-cli.exe`, `quorrin-qt.exe`, `quorrin-tx.exe`.
 4. Compare your build's SHA256 with the release checksums (reproducibility is a goal, not yet verified).

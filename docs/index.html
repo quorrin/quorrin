@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quorrin (QRRN) - KawPow GPU coin, fair launch</title>
+<meta name="description" content="Quorrin (QRRN): KawPow GPU coin. No premine, no dev fee, no masternodes. 100 QRRN per block, 60 s blocks, ~210M max supply. Windows wallet coming soon.">
+<meta name="theme-color" content="#070a16">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="30" height="30"> QUORRIN</a>
+  <ul>
+    <li><a href="#specs">Specs</a></li><li><a href="#emission">Emission</a></li><li><a href="#why">Why mine</a></li>
+    <li><a href="#download">Download</a></li><li><a href="#mine">Mine</a></li><li><a href="#roadmap">Roadmap</a></li>
+  </ul>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <img class="logo" src="assets/logo.svg" alt="Quorrin logo" width="132" height="132">
+  <h1>Quorrin</h1>
+  <p class="lead">A KawPow GPU coin with a fair launch. No premine, no dev fee, no masternodes - 100% of block rewards go to miners.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://github.com/perlmine1/quorrin/releases/latest">Download Windows wallet</a>
+    <a class="btn" href="https://github.com/perlmine1/quorrin">GitHub</a>
+  </div>
+  <div class="status"><b>Pre-launch.</b> Genesis time is TBD (announced at least 7 days ahead). No pools, explorer or exchange listings yet. No guaranteed profit or price.</div>
+</div>
+
+<section id="specs"><div class="wrap">
+  <h2>Specs</h2><p class="sub">Everything on one screen. Full details in <a href="https://github.com/perlmine1/quorrin/blob/main/docs/specs.md">docs/specs.md</a>.</p>
+  <div class="grid g4">
+    <div class="card stat"><div class="k">Algorithm</div><div class="v">KawPow</div></div>
+    <div class="card stat"><div class="k">Block time</div><div class="v">60 <small>sec</small></div></div>
+    <div class="card stat"><div class="k">Block reward</div><div class="v">100 <small>QRRN</small></div></div>
+    <div class="card stat"><div class="k">Halving</div><div class="v">~2 <small>years</small></div></div>
+    <div class="card stat"><div class="k">Max supply</div><div class="v">~210 M</div></div>
+    <div class="card stat"><div class="k">Premine / dev fee</div><div class="v">0 / 0</div></div>
+    <div class="card stat"><div class="k">Difficulty</div><div class="v">LWMA-3</div></div>
+    <div class="card stat"><div class="k">Maturity</div><div class="v">60 <small>blocks</small></div></div>
+  </div>
+  <table style="margin-top:18px">
+    <tr><th>Parameter</th><th>Value</th></tr>
+    <tr><td>Ticker</td><td class="num">QRRN</td></tr>
+    <tr><td>Max supply (exact)</td><td class="num">209,999,999.8845 QRRN</td></tr>
+    <tr><td>Halving interval</td><td class="num">1,050,000 blocks (729 days)</td></tr>
+    <tr><td>Address prefix</td><td class="num">q&hellip; (P2PKH), k&hellip; (P2SH)</td></tr>
+    <tr><td>Ports (mainnet)</td><td class="num">P2P 24317 &middot; RPC 24318</td></tr>
+    <tr><td>Consensus</td><td>Proof-of-Work only - no PoS, no masternodes, no ICO</td></tr>
+    <tr><td>Genesis</td><td>Unspendable coinbase; time TBD</td></tr>
+  </table>
+</div></section>
+
+<section id="emission"><div class="wrap">
+  <h2>Emission</h2>
+  <p class="sub">Reward = 100 QRRN, halved every 1,050,000 blocks. Era 0 issues half of the supply (about 144,000 QRRN per day). Math verified by <code>tools/emission.py</code> in the repo.</p>
+  <div class="two">
+    <div class="bars" aria-label="Cumulative supply by era">
+      <div class="bar"><span>Year 2</span><div><i style="width:50%"></i></div><b>50.0%</b></div>
+      <div class="bar"><span>Year 4</span><div><i style="width:75%"></i></div><b>75.0%</b></div>
+      <div class="bar"><span>Year 6</span><div><i style="width:87.5%"></i></div><b>87.5%</b></div>
+      <div class="bar"><span>Year 8</span><div><i style="width:93.75%"></i></div><b>93.8%</b></div>
+      <div class="bar"><span>Year 10</span><div><i style="width:96.88%"></i></div><b>96.9%</b></div>
+      <div class="bar"><span>Year 14</span><div><i style="width:99.22%"></i></div><b>99.2%</b></div>
+    </div>
+    <table>
+      <tr><th>Era</th><th>Reward</th><th>Era emission</th></tr>
+      <tr><td>0</td><td class="num">100</td><td class="num">105,000,000</td></tr>
+      <tr><td>1</td><td class="num">50</td><td class="num">52,500,000</td></tr>
+      <tr><td>2</td><td class="num">25</td><td class="num">26,250,000</td></tr>
+      <tr><td>3</td><td class="num">12.5</td><td class="num">13,125,000</td></tr>
+      <tr><td>4</td><td class="num">6.25</td><td class="num">6,562,500</td></tr>
+      <tr><td>&hellip;</td><td class="num">halves</td><td class="num">sum = 209,999,999.8845</td></tr>
+    </table>
+  </div>
+  <p class="small">No tail emission. The integer halving leaves 0.1155 QRRN less than a perfect 210,000,000.</p>
+</div></section>
+
+<section id="why"><div class="wrap">
+  <h2>Why mine it</h2><p class="sub">Facts, not promises.</p>
+  <div class="grid g3">
+    <div class="card"><h3>100% to miners</h3><p>No premine, no dev fee, no masternodes, no PoS dilution. The genesis coinbase is unspendable.</p></div>
+    <div class="card"><h3>Small DAG at launch</h3><p>A fresh KawPow chain starts at a ~1.0 GiB DAG and grows ~8 MiB per 7500 blocks. About 2 GiB after ~1.8 years, 4 GiB after ~5.5 years.</p></div>
+    <div class="card"><h3>Standard KawPow</h3><p>Compatible with T-Rex, TeamRedMiner, SRBMiner-MULTI and kawpowminer (to be confirmed on the public testnet).</p></div>
+    <div class="card"><h3>LWMA difficulty</h3><p>Retargets every block, so sudden hashrate jumps are absorbed in tens of blocks, not days.</p></div>
+    <div class="card"><h3>Fast payouts</h3><p>60-second blocks and 60-block coinbase maturity (about 1 hour).</p></div>
+    <div class="card"><h3>Open launch</h3><p>Source, parameters and checksums published before genesis; genesis time announced at least 7 days ahead.</p></div>
+  </div>
+</div></section>
+
+<section id="download"><div class="wrap">
+  <h2>Download</h2><p class="sub">Verify the SHA256 checksum from the release page before running.</p>
+  <table>
+    <tr><th>Platform</th><th>Status</th><th>Link</th></tr>
+    <tr><td>Windows 64-bit - Quorrin Core</td><td><span class="tag ok">coming soon</span></td><td><a href="https://github.com/perlmine1/quorrin/releases/latest">GitHub Releases</a></td></tr>
+    <tr><td>Linux</td><td><span class="tag dev">in development</span></td><td>-</td></tr>
+    <tr><td>macOS</td><td><span class="tag dev">in development</span></td><td>-</td></tr>
+    <tr><td>Android</td><td><span class="tag dev">in development</span></td><td>-</td></tr>
+  </table>
+  <p class="small">Guide: <a href="https://github.com/perlmine1/quorrin/blob/main/docs/wallet-guide-windows.md">Windows wallet guide</a> &middot; Back up your wallet and keep the passphrase: lost keys cannot be recovered.</p>
+</div></section>
+
+<section id="mine"><div class="wrap">
+  <h2>Mining quick start</h2>
+  <p class="sub">Replace <code>POOL_HOST:PORT</code> and <code>YOUR_QRRN_ADDRESS</code> (starts with <code>q</code>). Pools: coming soon. Flags vary by miner version - check <code>--help</code>.</p>
+<pre>t-rex -a kawpow -o stratum+tcp://POOL_HOST:PORT -u YOUR_QRRN_ADDRESS.rig1 -p x
+teamredminer -a kawpow -o stratum+tcp://POOL_HOST:PORT -u YOUR_QRRN_ADDRESS.rig1 -p x
+SRBMiner-MULTI.exe --algorithm kawpow --pool POOL_HOST:PORT --wallet YOUR_QRRN_ADDRESS.rig1 --password x
+kawpowminer -P stratum1+tcp://YOUR_QRRN_ADDRESS.rig1:x@POOL_HOST:PORT</pre>
+  <div class="grid g3">
+    <div class="card"><h3>Pools</h3><p>Coming soon - none announced yet.</p></div>
+    <div class="card"><h3>Explorer</h3><p>Coming soon.</p></div>
+    <div class="card"><h3>Full guide</h3><p><a href="https://github.com/perlmine1/quorrin/blob/main/docs/mining-guide.md">docs/mining-guide.md</a></p></div>
+  </div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+  <h2>Roadmap</h2><p class="sub">Status, no dates promised. <a href="https://github.com/perlmine1/quorrin/blob/main/docs/roadmap.md">Full roadmap</a>.</p>
+  <table>
+    <tr><th>Item</th><th>Status</th></tr>
+    <tr><td>Network spec, emission script, docs, website</td><td><span class="tag ok">done</span></td></tr>
+    <tr><td>Windows wallet</td><td><span class="tag ok">coming soon</span></td></tr>
+    <tr><td>Public testnet + miner compatibility tests</td><td><span class="tag">planned</span></td></tr>
+    <tr><td>Genesis (announced &ge; 7 days ahead)</td><td><span class="tag">TBD</span></td></tr>
+    <tr><td>Block explorer, pools</td><td><span class="tag dev">coming soon</span></td></tr>
+    <tr><td>Linux / macOS / Android wallets</td><td><span class="tag dev">in development</span></td></tr>
+    <tr><td>Exchange listings</td><td>none - not promised</td></tr>
+  </table>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>Quorrin (QRRN) &middot; MIT license &middot; no trackers, no external requests</div>
+  <div><a href="https://github.com/perlmine1/quorrin">GitHub</a> &middot; <a href="https://github.com/perlmine1/quorrin/blob/main/docs/faq.md">FAQ</a></div>
+  <div class="small" style="flex-basis:100%">Experimental software provided as-is. Not financial advice. A new coin may have no market value; there is no guarantee of profit, listings or pool availability. Parameters marked TBD are not final.</div>
+</div></footer>
+</body>
+</html>

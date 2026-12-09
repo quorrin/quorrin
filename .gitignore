@@ -1,0 +1,4 @@
+*.log
+evidence/
+previews/
+.DS_Store
